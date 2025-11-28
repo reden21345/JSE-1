@@ -1,0 +1,1 @@
+console.log("Hello, welcome to JSE 1!");
